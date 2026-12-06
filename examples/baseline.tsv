@@ -1,0 +1,9 @@
+# timestamp_ms	channel	value
+0	temp	22.1
+10	fan	800
+100	temp	22.2
+110	fan	802
+200	temp	22.1
+210	fan	801
+300	temp	22.2
+310	fan	801
